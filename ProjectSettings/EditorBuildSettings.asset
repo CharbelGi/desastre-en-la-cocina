@@ -9,6 +9,9 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
+    path: Assets/_Project/Scenes/pantallacarga_majo.unity
+    guid: 7c6246321d1f2cd4e8487229ba19be6f
+  - enabled: 1
     path: Assets/_Project/Scenes/menu_fernando.unity
     guid: 38eae78015754d24699811764ecdd157
   - enabled: 1
