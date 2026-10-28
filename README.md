@@ -1,8 +1,8 @@
-🎮 CatchGame3 — Videojuego desarrollado en Unity
+🎮 CatchGame — Videojuego desarrollado en Unity
 
 📌 1. Descripción del proyecto
 
-**CatchGame3** es un proyecto de desarrollo de videojuegos creado con el motor gráfico **Unity**, utilizando el lenguaje de programación **C#** para implementar las mecánicas, interacciones y funcionalidades del juego.
+**CatchGame** es un proyecto de desarrollo de videojuegos creado con el motor gráfico **Unity**, utilizando el lenguaje de programación **C#** para implementar las mecánicas, interacciones y funcionalidades del juego.
 
 El videojuego presenta una temática de cocina, donde el jugador interactúa con diferentes elementos como alimentos, utensilios y escenarios, mediante mecánicas diseñadas para ofrecer una experiencia dinámica y entretenida.
 
