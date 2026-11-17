@@ -1,0 +1,758 @@
+fileFormatVersion: 2
+guid: e2d8446e1b1ea4c46a61d613c78b1fa9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8699516486406026888
+    second: Chef tomas_0
+  - first:
+      213: -4608604666252865460
+    second: Chef tomas_1
+  - first:
+      213: 5682704095672509094
+    second: Chef tomas_2
+  - first:
+      213: 8634998997773832675
+    second: Chef tomas_3
+  - first:
+      213: 4404039814306132390
+    second: Chef tomas_4
+  - first:
+      213: 3853885211153489213
+    second: Chef tomas_5
+  - first:
+      213: -8321268270376784390
+    second: Chef tomas_6
+  - first:
+      213: -3811471694464156571
+    second: Chef tomas_7
+  - first:
+      213: -7436141547832338237
+    second: Chef tomas_8
+  - first:
+      213: -3529562408559702925
+    second: Chef tomas_9
+  - first:
+      213: -135647030779866541
+    second: Chef tomas_10
+  - first:
+      213: 7452440248166487219
+    second: Chef tomas_11
+  - first:
+      213: 7809939674861196759
+    second: Chef tomas_12
+  - first:
+      213: 1634781143921649092
+    second: Chef tomas_13
+  - first:
+      213: 7541922298725428479
+    second: Chef tomas_14
+  - first:
+      213: -6692723285206709393
+    second: Chef tomas_15
+  - first:
+      213: -8875492253704935248
+    second: Chef tomas_16
+  - first:
+      213: -1021094310337706931
+    second: Chef tomas_17
+  - first:
+      213: 1790987263037322941
+    second: Chef tomas_18
+  - first:
+      213: -7831520646043585262
+    second: Chef tomas_19
+  - first:
+      213: -3863698810256304183
+    second: Chef tomas_20
+  - first:
+      213: -102757766390937610
+    second: Chef tomas_21
+  - first:
+      213: -77736013139884365
+    second: Chef tomas_22
+  - first:
+      213: -7105150940444522390
+    second: Chef tomas_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chef tomas_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 319
+        width: 74
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886b2e10724eab870800000000000000
+      internalID: 8699516486406026888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_1
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 319
+        width: 74
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c405ac53972fa00c0800000000000000
+      internalID: -4608604666252865460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_2
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 318
+        width: 73
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a2a73a44450dde40800000000000000
+      internalID: 5682704095672509094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_3
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 319
+        width: 74
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1d92a96dda5d770800000000000000
+      internalID: 8634998997773832675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_4
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 319
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1f464a0ea4e1d30800000000000000
+      internalID: 4404039814306132390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_5
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 319
+        width: 73
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d5fe74e20cb7530800000000000000
+      internalID: 3853885211153489213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_6
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 219
+        width: 67
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd6677989ae48c80800000000000000
+      internalID: -8321268270376784390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_7
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 220
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cf10c10beea1bc0800000000000000
+      internalID: -3811471694464156571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_8
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 220
+        width: 61
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c81eed19a48dc890800000000000000
+      internalID: -7436141547832338237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_9
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 220
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c0a3990b9740fc0800000000000000
+      internalID: -3529562408559702925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_10
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 220
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35297838eb51e1ef0800000000000000
+      internalID: -135647030779866541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_11
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 220
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b499c5cbe26c6760800000000000000
+      internalID: 7452440248166487219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_12
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 220
+        width: 61
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d5d45561ca726c60800000000000000
+      internalID: 7809939674861196759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_13
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 220
+        width: 61
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5e4f8f9c8efa610800000000000000
+      internalID: 1634781143921649092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_14
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 119
+        width: 72
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffc60233f5a4aa860800000000000000
+      internalID: 7541922298725428479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_15
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 114
+        width: 77
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bc445b1abae13a0800000000000000
+      internalID: -6692723285206709393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_16
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 115
+        width: 70
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8af23d1dae3d480800000000000000
+      internalID: -8875492253704935248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_17
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 115
+        width: 69
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44062e722854d1f0800000000000000
+      internalID: -1021094310337706931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_18
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 6
+        width: 78
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6b69a3d6ddad810800000000000000
+      internalID: 1790987263037322941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_19
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 8
+        width: 79
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2153f613779d05390800000000000000
+      internalID: -7831520646043585262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_20
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 6
+        width: 81
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7d29f1762616ac0800000000000000
+      internalID: -3863698810256304183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_21
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 7
+        width: 90
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f70b5c1b5ee29ef0800000000000000
+      internalID: -102757766390937610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_22
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 11
+        width: 90
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b6ca860283dbeef0800000000000000
+      internalID: -77736013139884365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chef tomas_23
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 12
+        width: 92
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6885474dde656d90800000000000000
+      internalID: -7105150940444522390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9c81b0508f25f4646ad7546158f40530
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Chef tomas_0: 8699516486406026888
+      Chef tomas_1: -4608604666252865460
+      Chef tomas_10: -135647030779866541
+      Chef tomas_11: 7452440248166487219
+      Chef tomas_12: 7809939674861196759
+      Chef tomas_13: 1634781143921649092
+      Chef tomas_14: 7541922298725428479
+      Chef tomas_15: -6692723285206709393
+      Chef tomas_16: -8875492253704935248
+      Chef tomas_17: -1021094310337706931
+      Chef tomas_18: 1790987263037322941
+      Chef tomas_19: -7831520646043585262
+      Chef tomas_2: 5682704095672509094
+      Chef tomas_20: -3863698810256304183
+      Chef tomas_21: -102757766390937610
+      Chef tomas_22: -77736013139884365
+      Chef tomas_23: -7105150940444522390
+      Chef tomas_3: 8634998997773832675
+      Chef tomas_4: 4404039814306132390
+      Chef tomas_5: 3853885211153489213
+      Chef tomas_6: -8321268270376784390
+      Chef tomas_7: -3811471694464156571
+      Chef tomas_8: -7436141547832338237
+      Chef tomas_9: -3529562408559702925
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
