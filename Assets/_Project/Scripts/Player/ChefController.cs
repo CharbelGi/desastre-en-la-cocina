@@ -3,38 +3,88 @@ using UnityEngine.InputSystem;
 
 public class ChefController : MonoBehaviour
 {
-    [SerializeField] float velocidad = 8f;
+    [Header("Configuración de Movimiento")]
+    [SerializeField] float velocidadCaminar = 8f;
+    [SerializeField] float velocidadCorrer = 14f;
 
     Rigidbody2D cuerpo;
     InputAction mover;
     float entradaX;
-    float screenLimitX; // Límite calculado de la pantalla
+    float screenLimitX;
+    Animator anim;
+    bool estaMuerto = false;
 
     void Awake()
     {
         cuerpo = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
         mover = InputSystem.actions.FindAction("Move");
 
-        // Calculamos automáticamente el ancho de la pantalla según la cámara
         float camDist = Mathf.Abs(Camera.main.transform.position.z);
         Vector3 rightBoundary = Camera.main.ViewportToWorldPoint(new Vector3(1, 1, camDist));
-
-        // Ajusta el valor de resta (0.8f) según el ancho del sprite del chef para que tope exacto en el borde
         screenLimitX = rightBoundary.x - 0.8f;
     }
 
     void Update()
     {
+        if (estaMuerto) return;
+
         entradaX = mover.ReadValue<Vector2>().x;
+
+        // 1. Efecto Espejo
+        if (entradaX > 0)
+        {
+            transform.localScale = new Vector3(Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
+        else if (entradaX < 0)
+        {
+            transform.localScale = new Vector3(-Mathf.Abs(transform.localScale.x), transform.localScale.y, transform.localScale.z);
+        }
+
+        // 2. Correr con Shift
+        bool estaCorriendo = Keyboard.current.shiftKey.isPressed && Mathf.Abs(entradaX) > 0.1f;
+
+        // 3. Enviar datos al Animator
+        if (anim != null)
+        {
+            anim.SetFloat("Velocidad", Mathf.Abs(entradaX));
+            anim.SetBool("EstaCorriendo", estaCorriendo);
+        }
     }
 
     void FixedUpdate()
     {
-        // 1. Aplicamos el movimiento horizontal con físicas
-        cuerpo.linearVelocity = new Vector2(entradaX * velocidad, 0f);
+        if (estaMuerto)
+        {
+            cuerpo.linearVelocity = Vector2.zero;
+            return;
+        }
 
-        // 2. Restringimos la posición del Rigidbody para que no rebase los límites de la pantalla
+        bool estaCorriendo = Keyboard.current.shiftKey.isPressed && Mathf.Abs(entradaX) > 0.1f;
+        float velocidadActual = estaCorriendo ? velocidadCorrer : velocidadCaminar;
+
+        cuerpo.linearVelocity = new Vector2(entradaX * velocidadActual, 0f);
+
         float clampedX = Mathf.Clamp(cuerpo.position.x, -screenLimitX, screenLimitX);
         cuerpo.position = new Vector2(clampedX, cuerpo.position.y);
+    }
+
+    public void RecibirImpacto()
+    {
+        if (!estaMuerto && anim != null)
+        {
+            anim.SetTrigger("RecibirGolpe");
+        }
+    }
+
+    public void Morir()
+    {
+        estaMuerto = true;
+        cuerpo.linearVelocity = Vector2.zero;
+
+        if (anim != null)
+        {
+            anim.SetBool("EstaMuerto", true);
+        }
     }
 }

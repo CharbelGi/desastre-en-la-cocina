@@ -13,7 +13,7 @@ public class GameManager : MonoBehaviour
 
     [Header("Control de Frutas Perdidas")]
     public int missedFruits = 0;
-    public int maxMissedFruits = 5;
+    public int maxMissedFruits = 10;
 
     [Header("Referencias de UI")]
     public TextMeshProUGUI scoreText;

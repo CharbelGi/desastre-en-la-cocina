@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 0c60123fc0191bb47bdadf296a499cde
+guid: a055d7a82dd12454f89f908008ddf1b8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -608534540716619339
-    second: Sarten_0
+      213: 2000304209446663143
+    second: caja_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Sarten_0
+      name: caja_0
       rect:
         serializedVersion: 2
-        x: 12
-        y: 21
-        width: 292
-        height: 191
+        x: 10
+        y: 11
+        width: 479
+        height: 479
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 5b9c7033f0d0e87f0800000000000000
-      internalID: -608534540716619339
+      spriteID: 7e379c6941282cb10800000000000000
+      internalID: 2000304209446663143
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Sarten_0: -608534540716619339
+      caja_0: 2000304209446663143
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

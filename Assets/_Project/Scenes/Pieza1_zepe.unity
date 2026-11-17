@@ -135,7 +135,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &209071378
 Transform:
   m_ObjectHideFlags: 0
@@ -1220,7 +1220,7 @@ Transform:
   m_GameObject: {fileID: 1156832966}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -10.346, y: 0.513, z: 0}
+  m_LocalPosition: {x: -8.9, y: 0.55, z: 0}
   m_LocalScale: {x: 1.1, y: 8.9598, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1466,7 +1466,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Frutas rotas: 0/5'
+  m_text: 'Frutas rotas: 0/10'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1532,7 +1532,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -401.26917, y: -152.51184, z: 374.61652, w: 152.51184}
+  m_margin: {x: -372.8772, y: -226.87161, z: 289.44077, w: 218.75964}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1669,7 +1669,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -382.02014, y: -196.93262, z: 384.9816, w: 173.24158}
+  m_margin: {x: -344.1642, y: -261.8285, z: 330.90176, w: 257.0653}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1806,7 +1806,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 435.32483, y: -208.77832, z: -411.6338, w: 176.203}
+  m_margin: {x: 435.32483, y: -260.1542, z: -411.6338, w: 262.73077}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -1831,9 +1831,9 @@ GameObject:
   - component: {fileID: 1568710671}
   - component: {fileID: 1568710670}
   - component: {fileID: 1568710669}
-  - component: {fileID: 1568710668}
   - component: {fileID: 1568710672}
   - component: {fileID: 1568710673}
+  - component: {fileID: 1568710674}
   m_Layer: 0
   m_Name: ChefTomas
   m_TagString: Player
@@ -1841,52 +1841,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!61 &1568710668
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1568710667}
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Density: 1
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_ForceSendLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ForceReceiveLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_ContactCaptureLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_CallbackLayers:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_CompositeOperation: 0
-  m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.33, y: 2.72}
-    newSize: {x: 2.33, y: 2.72}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 1.5, y: 1.5}
-  m_EdgeRadius: 0
 --- !u!50 &1568710669
 Rigidbody2D:
   serializedVersion: 5
@@ -1948,17 +1902,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.0038009584, y: 0.02660656}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.33, y: 2.72}
+    oldSize: {x: 0.2, y: 0.2}
     newSize: {x: 2.33, y: 2.72}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.65791494, y: 0.5971}
   m_EdgeRadius: 0
 --- !u!4 &1568710671
 Transform:
@@ -1970,7 +1924,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: -3.25, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 3, y: 3, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1987,7 +1941,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcc7b7559f24589419853db0fb23d0a7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ChefController
-  velocidad: 8
+  velocidadCaminar: 8
+  velocidadCorrer: 14
 --- !u!212 &1568710673
 SpriteRenderer:
   serializedVersion: 3
@@ -2035,9 +1990,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 5
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 9155964915330805938, guid: 8cf845351e1633d428c7785073ce5409, type: 3}
+  m_Sprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -2048,6 +2003,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &1568710674
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1568710667}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: b772a3afda4ee9e4695df5d43bb2328c, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 2
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &1603648082
 GameObject:
   m_ObjectHideFlags: 0
@@ -2226,10 +2203,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   score: 0
-  targetScore: 250
+  targetScore: 500
   lives: 3
   missedFruits: 0
-  maxMissedFruits: 5
+  maxMissedFruits: 10
   scoreText: {fileID: 1490067660}
   livesText: {fileID: 1554107041}
   missedText: {fileID: 1425638081}
@@ -2408,7 +2385,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 1, y: 2}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1799157252
@@ -2536,7 +2513,7 @@ Transform:
   m_GameObject: {fileID: 1812795341}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 10.375, y: 0.52, z: 0}
+  m_LocalPosition: {x: 8.96, y: 0.45, z: 0}
   m_LocalScale: {x: 1.1, y: 8.80022, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2751,9 +2728,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ItemSpawner
   fruitPrefabs:
+  - {fileID: 8155556703289977919, guid: fc2a279dd3f2065448c0309e102d0db6, type: 3}
+  - {fileID: 3012715179374597917, guid: 24d8f26a3200d8f41bd83328cca68f5b, type: 3}
+  - {fileID: 2538154563097874, guid: 8024a602d4a92554d9abe7941d9d728a, type: 3}
   - {fileID: 5259287220089038624, guid: e9b97593f4370aa4e89c0d1ff82bab38, type: 3}
+  - {fileID: 9222311490188088789, guid: 768f45a3e8889d54da3ff3371591df9e, type: 3}
   toolPrefabs:
   - {fileID: 4321408917699615226, guid: 25432c2ce25b57f48bb3ce731e40ad88, type: 3}
+  - {fileID: 640078265225358944, guid: 49142b9b77572544aa733a07d06eab83, type: 3}
+  - {fileID: 3365819305426488698, guid: 5b66dc0fae8296e40a6e22dc69853d1f, type: 3}
+  bombPrefabs:
+  - {fileID: 6444955126539321021, guid: 28d98b1ed39e6a84990d3c86332af705, type: 3}
+  coinPrefabs:
+  - {fileID: 683318206630113815, guid: 42b21923693d2bd418d47695fc3af359, type: 3}
+  specialCoinPrefabs:
+  - {fileID: 4000577037538644013, guid: b1964a29aa813fb44a5ccff02b820504, type: 3}
   spawnInterval: 1.2
   minSpawnInterval: 0.4
   spawnRangeX: 6.5
