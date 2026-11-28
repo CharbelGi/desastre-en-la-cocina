@@ -3,13 +3,41 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
+    [Header("Pestaña de Selección de Niveles")]
+    public GameObject levelSelectPanel;
+
     public void Jugar()
     {
-        // 1. Le decimos a la pantalla de carga cuál escena queremos abrir después
+        PlayerPrefs.DeleteKey("SelectedLevelIndex");
         pantallacarga.escenaDestino = "Pieza1_zepe";
+        SceneManager.LoadScene("pantallacarga_majo");
+    }
 
-        // 2. Cargamos la escena de la pantalla de carga 
-        // (REEMPLAZA "NombreDeTuEscenaDeCarga" por el nombre exacto de tu escena de carga en Unity)
+    public void OpenLevelSelect()
+    {
+        if (levelSelectPanel != null)
+        {
+            levelSelectPanel.SetActive(true);
+        }
+    }
+
+    public void CloseLevelSelect()
+    {
+        if (levelSelectPanel != null)
+        {
+            levelSelectPanel.SetActive(false);
+        }
+    }
+
+    // 0 = Nivel 1, 1 = Nivel 2, 2 = Nivel 3, 3 = Nivel 4, 4 = Nivel 5
+    public void SelectAndPlayLevel(int levelIndex)
+    {
+        int clampedIndex = Mathf.Clamp(levelIndex, 0, 4);
+        PlayerPrefs.SetInt("SelectedLevelIndex", clampedIndex);
+        PlayerPrefs.Save();
+
+        Time.timeScale = 1f;
+        pantallacarga.escenaDestino = "Pieza1_zepe";
         SceneManager.LoadScene("pantallacarga_majo");
     }
 

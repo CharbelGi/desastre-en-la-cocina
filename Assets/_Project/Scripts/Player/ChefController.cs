@@ -27,7 +27,19 @@ public class ChefController : MonoBehaviour
 
     void Update()
     {
-        if (estaMuerto) return;
+        bool bloqueadoPorEstado = estaMuerto ||
+            (GameManager.Instance != null && (GameManager.Instance.isGameOver || GameManager.Instance.isLevelStarting));
+
+        if (bloqueadoPorEstado)
+        {
+            entradaX = 0f;
+            if (anim != null && !estaMuerto)
+            {
+                anim.SetFloat("Velocidad", 0f);
+                anim.SetBool("EstaCorriendo", false);
+            }
+            return;
+        }
 
         entradaX = mover.ReadValue<Vector2>().x;
 
@@ -42,7 +54,7 @@ public class ChefController : MonoBehaviour
         }
 
         // 2. Correr con Shift
-        bool estaCorriendo = Keyboard.current.shiftKey.isPressed && Mathf.Abs(entradaX) > 0.1f;
+        bool estaCorriendo = Keyboard.current != null && Keyboard.current.shiftKey.isPressed && Mathf.Abs(entradaX) > 0.1f;
 
         // 3. Enviar datos al Animator
         if (anim != null)
@@ -54,13 +66,16 @@ public class ChefController : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (estaMuerto)
+        bool bloqueadoPorEstado = estaMuerto ||
+            (GameManager.Instance != null && (GameManager.Instance.isGameOver || GameManager.Instance.isLevelStarting));
+
+        if (bloqueadoPorEstado)
         {
-            cuerpo.linearVelocity = Vector2.zero;
+            if (cuerpo != null) cuerpo.linearVelocity = Vector2.zero;
             return;
         }
 
-        bool estaCorriendo = Keyboard.current.shiftKey.isPressed && Mathf.Abs(entradaX) > 0.1f;
+        bool estaCorriendo = Keyboard.current != null && Keyboard.current.shiftKey.isPressed && Mathf.Abs(entradaX) > 0.1f;
         float velocidadActual = estaCorriendo ? velocidadCorrer : velocidadCaminar;
 
         cuerpo.linearVelocity = new Vector2(entradaX * velocidadActual, 0f);
@@ -77,14 +92,39 @@ public class ChefController : MonoBehaviour
         }
     }
 
-    public void Morir()
+    public void ReiniciarEstado()
     {
-        estaMuerto = true;
-        cuerpo.linearVelocity = Vector2.zero;
+        estaMuerto = false;
+        entradaX = 0f;
+
+        if (cuerpo != null)
+        {
+            cuerpo.linearVelocity = Vector2.zero;
+        }
 
         if (anim != null)
         {
+            anim.enabled = true;
+            anim.updateMode = AnimatorUpdateMode.Normal;
+            anim.SetBool("EstaMuerto", false);
+            anim.SetFloat("Velocidad", 0f);
+            anim.SetBool("EstaCorriendo", false);
+            anim.Play("Chef_Idle", 0, 0f);
+            anim.Update(0f);
+        }
+    }
+
+    public void Morir()
+    {
+        estaMuerto = true;
+        if (cuerpo != null) cuerpo.linearVelocity = Vector2.zero;
+
+        if (anim != null)
+        {
+            anim.updateMode = AnimatorUpdateMode.UnscaledTime;
             anim.SetBool("EstaMuerto", true);
+            anim.Play("Chef_Death", 0, 0f);
+            anim.Update(0f);
         }
     }
 }

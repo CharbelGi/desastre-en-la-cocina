@@ -10,6 +10,9 @@ public class FallingObject : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
+        if (GameManager.Instance != null && GameManager.Instance.isGameOver)
+            return;
+
         if (collision.CompareTag("Player"))
         {
             if (GameManager.Instance != null)
