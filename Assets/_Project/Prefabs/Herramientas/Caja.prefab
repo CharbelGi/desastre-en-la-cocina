@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 613104943839693724}
   - component: {fileID: 7110109362506645391}
   - component: {fileID: 6894607657368842501}
+  - component: {fileID: 2132363555243930084}
   m_Layer: 0
   m_Name: Caja
   m_TagString: Untagged
@@ -181,3 +182,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FallingObject
   tipo: 1
+--- !u!114 &2132363555243930084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4321408917699615226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10f2f81e892f3d04c9a03fbe027fd149, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidosObjetos
+  sonidoFruta: {fileID: 8300000, guid: 7a32379f1beb82d4ebe2c640ebc42c14, type: 3}
+  sonidoMoneda: {fileID: 8300000, guid: d8482660e4599d8469a862fcbd9a818f, type: 3}
+  sonidoMonedaEspecial: {fileID: 8300000, guid: 07bad4d8ddf85bb4b88b6ea63be100ba, type: 3}
+  sonidoHerramienta: {fileID: 8300000, guid: b84afb1d4bdf9e74da4cfcc76fe3f27b, type: 3}
+  sonidoBomba: {fileID: 8300000, guid: ee75a487247acbc4c946c1721dec1022, type: 3}

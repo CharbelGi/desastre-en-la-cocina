@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 6903623301447466406}
   - component: {fileID: 197243213614126067}
   - component: {fileID: 7982230571390903097}
+  - component: {fileID: 990860444935836541}
   m_Layer: 0
   m_Name: cebolla
   m_TagString: Untagged
@@ -171,3 +172,20 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FallingObject
   tipo: 0
+--- !u!114 &990860444935836541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2538154563097874}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10f2f81e892f3d04c9a03fbe027fd149, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidosObjetos
+  sonidoFruta: {fileID: 8300000, guid: 7a32379f1beb82d4ebe2c640ebc42c14, type: 3}
+  sonidoMoneda: {fileID: 8300000, guid: d8482660e4599d8469a862fcbd9a818f, type: 3}
+  sonidoMonedaEspecial: {fileID: 8300000, guid: 07bad4d8ddf85bb4b88b6ea63be100ba, type: 3}
+  sonidoHerramienta: {fileID: 0}
+  sonidoBomba: {fileID: 8300000, guid: ee75a487247acbc4c946c1721dec1022, type: 3}
