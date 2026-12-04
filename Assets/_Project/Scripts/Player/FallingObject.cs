@@ -1,4 +1,5 @@
-﻿using UnityEngine;
+﻿
+using UnityEngine;
 
 public class FallingObject : MonoBehaviour
 {
@@ -8,6 +9,8 @@ public class FallingObject : MonoBehaviour
     [Tooltip("Elige qué tipo de objeto es este prefab.")]
     public TipoObjeto tipo = TipoObjeto.Fruta;
 
+    private SonidosObjetos sonidos;
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (GameManager.Instance != null && GameManager.Instance.isGameOver)
@@ -15,6 +18,11 @@ public class FallingObject : MonoBehaviour
 
         if (collision.CompareTag("Player"))
         {
+            sonidos = GetComponent<SonidosObjetos>();
+
+            if (sonidos != null)
+                sonidos.ReproducirSonido(tipo);
+
             if (GameManager.Instance != null)
             {
                 switch (tipo)
@@ -39,6 +47,7 @@ public class FallingObject : MonoBehaviour
                         GameManager.Instance.LoseLife(1);
 
                         ChefController chef = collision.GetComponent<ChefController>();
+
                         if (chef != null)
                         {
                             if (GameManager.Instance.isGameOver)
@@ -48,13 +57,13 @@ public class FallingObject : MonoBehaviour
                         }
 
                         DetonarBomba();
-                        return; // Evita que se destruya al instante antes de animarse
+                        return;
                 }
             }
 
             Destroy(gameObject);
         }
-        else if (collision.CompareTag("Finish") || collision.name.Contains("Piso"))
+        else if (EsPiso(collision))
         {
             if (tipo == TipoObjeto.Fruta && GameManager.Instance != null)
             {
@@ -65,30 +74,45 @@ public class FallingObject : MonoBehaviour
         }
     }
 
+    private bool EsPiso(Collider2D collision)
+    {
+        Transform actual = collision.transform;
+
+        while (actual != null)
+        {
+            if (actual.CompareTag("Finish") || actual.name.Contains("Piso"))
+                return true;
+
+            actual = actual.parent;
+        }
+
+        return false;
+    }
+
     private void DetonarBomba()
     {
-        // 1. Apagar el collider para que no golpee dos veces ni toque el piso
         Collider2D col = GetComponent<Collider2D>();
-        if (col != null) col.enabled = false;
 
-        // 2. Congelar la bomba en el punto exacto del impacto
+        if (col != null)
+            col.enabled = false;
+
         Rigidbody2D rb = GetComponent<Rigidbody2D>();
+
         if (rb != null)
         {
             rb.linearVelocity = Vector2.zero;
             rb.bodyType = RigidbodyType2D.Kinematic;
         }
 
-        // 3. Dibujar la explosión por delante del Chef
         SpriteRenderer sr = GetComponent<SpriteRenderer>();
-        if (sr != null) sr.sortingOrder = 10;
 
-        // 4. Reproducir Anim_Explosion y eliminar el objeto al terminar
+        if (sr != null)
+            sr.sortingOrder = 10;
+
         Animator anim = GetComponent<Animator>();
+
         if (anim != null)
-        {
             anim.SetTrigger("Explotar");
-        }
 
         Destroy(gameObject, 0.35f);
     }
