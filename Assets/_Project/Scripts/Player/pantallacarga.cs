@@ -44,7 +44,7 @@ public class pantallacarga : MonoBehaviour
         // Asegura que la barra llegue al 100% antes de cambiar de escena
         if (barraDeCarga != null)
         {
-            barraDeCarga.value = 1f;
+            barraDeCarga.value = 3f;
         }
 
         yield return new WaitForSeconds(0.3f);
