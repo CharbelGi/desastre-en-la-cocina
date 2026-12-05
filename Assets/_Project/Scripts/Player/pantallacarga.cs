@@ -31,7 +31,7 @@ public class pantallacarga : MonoBehaviour
         {
             tiempoTranscurrido += Time.deltaTime;
 
-            // Calcula el progreso de la barra basado en el tiempo
+            // Calcula el progreso de la barra de carga
             float progresoBarra = Mathf.Clamp01(tiempoTranscurrido / tiempoMinimoCarga);
 
             if (barraDeCarga != null)
