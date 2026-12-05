@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class pantallacarga : MonoBehaviour
 {
-    [Header("Configuración de Carga")]
+    [Header("Configuración de Carga del Juego")]
     [SerializeField] private Slider barraDeCarga;
     [SerializeField] private float tiempoMinimoCarga = 5.0f; // Tiempo en segundos que durará la pantalla
 
