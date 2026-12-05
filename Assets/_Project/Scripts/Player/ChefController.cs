@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -35,7 +36,7 @@ public class ChefController : MonoBehaviour
             entradaX = 0f;
             if (anim != null && !estaMuerto)
             {
-                anim.SetFloat("Velocidad", 0f);
+                anim.SetFloat("Velocidad mucho", 0f);
                 anim.SetBool("EstaCorriendo", false);
             }
             return;
