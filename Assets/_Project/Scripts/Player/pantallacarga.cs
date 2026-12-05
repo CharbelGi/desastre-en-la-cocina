@@ -9,7 +9,7 @@ public class pantallacarga : MonoBehaviour
     [SerializeField] private Slider barraDeCarga;
     [SerializeField] private float tiempoMinimoCarga = 5.0f; // Tiempo en segundos que durará la pantalla
 
-    // Variable estática que recibe la escena destino enviada desde el menú
+    // Conexion con la escena de zepeda 
     public static string escenaDestino = "Pieza1_zepe";
 
     private void Start()
