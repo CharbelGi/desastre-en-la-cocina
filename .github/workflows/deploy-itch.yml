@@ -34,6 +34,7 @@ jobs:
         with:
           targetPlatform: WebGL
           buildsPath: build
+          unityVersion: 6000.6.9f1
 
       - name: Instalar butler
         run: |
