@@ -1,3 +1,4 @@
+
 name: Publicar en itch.io
 
 on:
@@ -44,6 +45,18 @@ jobs:
           targetPlatform: WebGL
           buildsPath: build
           unityVersion: 6000.6.9f1
+
+      - name: Comprobar compilación
+        run: |
+          if [ ! -d "build/WebGL" ]; then
+            echo "ERROR: No se encontró la compilación WebGL"
+            exit 1
+          fi
+          if [ ! -f "build/WebGL/index.html" ]; then
+            echo "ERROR: No se encontró index.html"
+            exit 1
+          fi
+          echo "Compilación WebGL encontrada correctamente"
 
       - name: Instalar butler
         run: |
