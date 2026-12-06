@@ -1,3 +1,4 @@
+
 name: Publicar en itch.io
 
 on:
@@ -12,6 +13,15 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
+      - name: Liberar espacio en disco
+        run: |
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /usr/local/lib/android
+          sudo rm -rf /opt/ghc
+          sudo rm -rf /usr/local/share/boost
+          sudo apt-get clean
+          docker system prune -af
+
       - name: Descargar el código
         uses: actions/checkout@v4
         with:
@@ -34,6 +44,21 @@ jobs:
         with:
           targetPlatform: WebGL
           buildsPath: build
+          unityVersion: 6000.6.9f1
+
+      - name: Comprobar compilación
+        run: |
+          if [ ! -d "build/WebGL" ]; then
+            echo "ERROR: No se encontró la compilación WebGL"
+            exit 1
+          fi
+
+          if [ ! -f "build/WebGL/index.html" ]; then
+            echo "ERROR: No se encontró index.html"
+            exit 1
+          fi
+
+          echo "Compilación WebGL encontrada correctamente"
 
       - name: Instalar butler
         run: |
