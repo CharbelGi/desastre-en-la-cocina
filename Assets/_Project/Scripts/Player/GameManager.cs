@@ -376,7 +376,7 @@ public class GameManager : MonoBehaviour
 
     void ClearActiveFallingObjects()
     {
-        FallingObject[] fallingObjects = FindObjectsByType<FallingObject>(FindObjectsSortMode.None);
+        FallingObject[] fallingObjects = FindObjectsByType<FallingObject>();
         foreach (FallingObject obj in fallingObjects)
         {
             if (obj != null)
