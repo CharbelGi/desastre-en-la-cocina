@@ -1,3 +1,4 @@
+# Workflow completo para el despliegue de Desastre en la Cocina
 
 name: Publicar en itch.io
 
@@ -58,26 +59,34 @@ jobs:
           unityVersion: 6000.6.9f1
 
       - name: Comprobar compilación
+        id: carpeta
         run: |
-          if [ ! -d "build/WebGL" ]; then
-            echo "ERROR: No se encontró la compilación WebGL"
-            exit 1
-          fi
-          if [ ! -f "build/WebGL/index.html" ]; then
+          echo "Buscando archivos de la compilación..."
+          find build -maxdepth 4 -type f
+
+          INDEX=$(find build -type f -name index.html -print -quit)
+
+          if [ -z "$INDEX" ]; then
             echo "ERROR: No se encontró index.html"
             exit 1
           fi
+
+          RUTA=$(dirname "$INDEX")
+          echo "ruta=$RUTA" >> "$GITHUB_OUTPUT"
           echo "Compilación WebGL encontrada correctamente"
+          echo "Ubicación: $RUTA"
 
       - name: Instalar butler
         run: |
-          curl -L -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
-          unzip butler.zip
-          chmod +x butler
-          sudo mv butler /usr/local/bin/butler
+          curl -fL -o butler.zip https://broth.itch.zone/butler/linux-amd64/LATEST/archive/default
+          unzip -q butler.zip -d butler
+          chmod +x butler/butler
+          ./butler/butler -V
 
       - name: Subir a itch.io
         env:
           BUTLER_API_KEY: ${{ secrets.BUTLER_API_KEY }}
         run: |
-          butler push build/WebGL ${{ vars.ITCH_USER }}/${{ vars.ITCH_GAME }}:html5
+          ./butler/butler push "${{ steps.carpeta.outputs.ruta }}" \
+            "${{ vars.ITCH_USER }}/${{ vars.ITCH_GAME }}:html5" \
+            --userversion "1.0.${{ github.run_number }}"
