@@ -5,11 +5,12 @@ using UnityEngine.UI;
 
 public class pantallacarga : MonoBehaviour
 {
-    [Header("Configuración de Carga")]
+    [Header("Configuración de Carga del Juego")]
+    //barra de carga
     [SerializeField] private Slider barraDeCarga;
     [SerializeField] private float tiempoMinimoCarga = 5.0f; // Tiempo en segundos que durará la pantalla
 
-    // Variable estática que recibe la escena destino enviada desde el menú
+    // Conexion con la escena de zepeda 
     public static string escenaDestino = "Pieza1_zepe";
 
     private void Start()
@@ -30,7 +31,7 @@ public class pantallacarga : MonoBehaviour
         {
             tiempoTranscurrido += Time.deltaTime;
 
-            // Calcula el progreso de la barra basado en el tiempo
+            // Calcula el progreso de la barra de carga
             float progresoBarra = Mathf.Clamp01(tiempoTranscurrido / tiempoMinimoCarga);
 
             if (barraDeCarga != null)
