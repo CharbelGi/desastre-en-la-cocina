@@ -35,6 +35,17 @@ jobs:
           restore-keys: |
             Library-WebGL-
 
+      - name: Comprobar secretos de Unity
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          UNITY_EMAIL: ${{ secrets.UNITY_EMAIL }}
+          UNITY_PASSWORD: ${{ secrets.UNITY_PASSWORD }}
+        run: |
+          test -n "$UNITY_LICENSE" && echo "Licencia: presente" || exit 1
+          test -n "$UNITY_EMAIL" && echo "Correo: presente" || exit 1
+          test -n "$UNITY_PASSWORD" && echo "Contraseña: presente" || exit 1
+          echo "Los tres secretos están disponibles."
+
       - name: Compilar para Web con Unity
         uses: game-ci/unity-builder@v4
         env:
@@ -52,12 +63,10 @@ jobs:
             echo "ERROR: No se encontró la compilación WebGL"
             exit 1
           fi
-
           if [ ! -f "build/WebGL/index.html" ]; then
             echo "ERROR: No se encontró index.html"
             exit 1
           fi
-
           echo "Compilación WebGL encontrada correctamente"
 
       - name: Instalar butler
